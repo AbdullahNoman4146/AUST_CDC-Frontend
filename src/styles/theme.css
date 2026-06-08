@@ -1,0 +1,63 @@
+:root {
+  --font-size: 16px;
+  --background: #ffffff;
+  --foreground: #252460;
+  --card: #ffffff;
+  --card-foreground: #252460;
+  --popover: #ffffff;
+  --popover-foreground: #252460;
+  --primary: #252460;
+  --primary-foreground: #ffffff;
+  --secondary: #f5f5f7;
+  --secondary-foreground: #252460;
+  --muted: #f5f5f7;
+  --muted-foreground: #6b6b80;
+  --accent: #e9e9ef;
+  --accent-foreground: #252460;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: rgba(37, 36, 96, 0.15);
+  --input: transparent;
+  --input-background: #f5f5f7;
+  --switch-background: #cbced4;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: rgba(37, 36, 96, 0.3);
+  --chart-1: #252460;
+  --chart-2: #6366f1;
+  --chart-3: #8b5cf6;
+  --chart-4: #a78bfa;
+  --chart-5: #c4b5fd;
+  --radius: 0.625rem;
+  --sidebar: #fafafa;
+  --sidebar-foreground: #252460;
+  --sidebar-primary: #252460;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f5f5f7;
+  --sidebar-accent-foreground: #252460;
+  --sidebar-border: rgba(37, 36, 96, 0.1);
+  --sidebar-ring: rgba(37, 36, 96, 0.3);
+}
+
+/* Grid Pattern for Futuristic Background */
+.grid-pattern {
+  background-image:
+    linear-gradient(rgba(37, 36, 96, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 36, 96, 0.08) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+/* Glass Morphism Effect */
+.glass {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(37, 36, 96, 0.15);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(37, 36, 96, 0.15);
+}
